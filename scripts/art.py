@@ -1,5 +1,4 @@
 from pathlib import Path
-import math, random
 root=Path(__file__).resolve().parents[1]/'public/art'
 def svg(w,h,body):
  return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}">'+body+'</svg>'
@@ -14,13 +13,3 @@ for x,y,u,v in [(128,108,235,161),(235,161,345,105),(345,105,458,158),(345,105,4
 for x,y,n in [(120,86,'REST'),(234,139,'BULLMQ'),(344,82,'REDIS'),(458,133,'WORKER'),(454,31,'DB')]:
  body+=rack(x,y,'#3c635d')+text(x-18,y+49,n)
 (root/'tavalodto.svg').write_text(svg(580,220,body))
-rng=random.Random(29)
-body='<defs><radialGradient id="night"><stop stop-color="#263247"/><stop offset="1" stop-color="#121821"/></radialGradient><radialGradient id="moon" cx="33%" cy="26%"><stop stop-color="#f1e5cb"/><stop offset=".62" stop-color="#a69c8e"/><stop offset="1" stop-color="#49454c"/></radialGradient><clipPath id="clip"><circle cx="238" cy="106" r="64"/></clipPath></defs><rect width="100%" height="100%" fill="url(#night)"/>'
-for i in range(125):
- x,y=rng.randrange(580),rng.randrange(220);body+=f'<circle cx="{x}" cy="{y}" r="{rng.uniform(.35,1.4):.1f}" fill="#e4d9c1" opacity="{rng.uniform(.25,.9):.2f}"/>'
-for ry in [59,84]:body+=f'<ellipse cx="290" cy="108" rx="{ry*2.4}" ry="{ry*.6}" transform="rotate(-16 290 108)" fill="none" stroke="#8194aa" stroke-width=".7" stroke-dasharray="3 5"/>'
-body+='<circle cx="238" cy="106" r="64" fill="url(#moon)"/><g clip-path="url(#clip)">'
-for i in range(90):
- x,y=rng.randrange(178,300),rng.randrange(43,170);rr=rng.uniform(1,8);body+=f'<ellipse cx="{x}" cy="{y}" rx="{rr:.1f}" ry="{rr*.72:.1f}" fill="#554f51" opacity=".18" stroke="#e0d8c4" stroke-width=".6"/>'
-body+='</g><path d="m373 60 3 13 14 4-14 3-3 14-4-14-13-3 13-4Z" fill="#fae7b2"/>'
-(root/'moon-star.svg').write_text(svg(580,220,body))

@@ -224,7 +224,7 @@ export default function App({ lang, slug }: { lang: Lang; slug?: string }) {
             <h1>{current.name[lang]}</h1>
             <p className="lead">{current.summary[lang]}</p>
             <span className="chip">{current.category[lang]}</span>
-            {["tavalodto", "moon-star"].includes(current.slug) && (
+            {current.slug === "tavalodto" && (
               <img
                 className="caseart"
                 src={art(current.slug)}
@@ -318,11 +318,11 @@ export default function App({ lang, slug }: { lang: Lang; slug?: string }) {
               >
                 <span className="sectionnote">
                   <BookOpen size={15} />
-                  {fa ? "پنج مطالعهٔ موردی" : "Five case studies"}
+                  {fa ? "چهار مطالعهٔ موردی" : "Four case studies"}
                 </span>
               </SectionHead>
               <div className="features">
-                {projects.slice(0, 2).map((p) => (
+                {projects.slice(0, 1).map((p) => (
                   <CompactCard
                     key={p.slug}
                     className="feature-card"
@@ -338,7 +338,7 @@ export default function App({ lang, slug }: { lang: Lang; slug?: string }) {
                 ))}
               </div>
               <div className="projectrows">
-                {projects.slice(2).map((p, i) => {
+                {projects.slice(1).map((p, i) => {
                   const Icon = [Net, Database, Boxes][i];
                   return (
                     <a key={p.slug} href={casePath(lang, p.slug)}>
@@ -467,7 +467,12 @@ export default function App({ lang, slug }: { lang: Lang; slug?: string }) {
                   <Github size={17} /> GitHub / 029MP <ArrowUpRight size={15} />
                 </a>
                 {profile.social.map((s) => (
-                  <a key={s.url} href={s.url}>
+                  <a
+                    className="button outline"
+                    dir="ltr"
+                    key={s.url}
+                    href={s.url}
+                  >
                     {s.label}
                   </a>
                 ))}

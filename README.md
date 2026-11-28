@@ -1,6 +1,6 @@
 # MmDoo · Engineering portfolio
 
-A bilingual field guide to Mohammad Pourghezel’s backend and infrastructure work. Persian is the default. English has its own shareable URLs. Both editions and all ten localized case-study pages are rendered to HTML at build time.
+A bilingual field guide to Mohammad Pourghezel’s backend and infrastructure work. Persian is the default. English has its own shareable URLs. Both editions and all eight localized case-study pages are rendered to HTML at build time.
 
 **Production target** [029mp.github.io](https://029mp.github.io/) · **Profile** [029MP](https://github.com/029MP)
 
@@ -16,7 +16,7 @@ A bilingual field guide to Mohammad Pourghezel’s backend and infrastructure wo
 ## Features
 
 - Inspect six technologies on the isometric network diagram using a pointer, touch or a keyboard. The diagram uses SVG, CSS and local technology marks.
-- Explore five project case studies drawn from the supplied profile. Each covers the problem, Mohammad’s responsibility, architecture and stack.
+- Explore four project case studies drawn from the supplied profile. Each covers the problem, Mohammad’s responsibility, architecture and stack.
 - Select a conceptual request flow in the infrastructure lab, inspect individual nodes and play or pause packet animation.
 - Press Ctrl+K or Cmd+K to search navigation commands. Use the arrow keys and Enter to select one.
 - The local terminal supports help, history, prefix completion, recall, neofetch and plain-text echo. Type help for the full list.
@@ -66,7 +66,7 @@ Navigation text comes from i18next. The content model binds longer technical cop
 
 ## Design and assets
 
-The shared visual signature is an isometric server rack with inspectable ports. Read [DESIGN.md](DESIGN.md) before changing the palette, typography or layout. Original project illustrations in public/art are conceptual. The four Fontsource packages supply self-hosted WOFF2 fonts with license notices in public/fonts/licenses. The technology marks derive from Simple Icons and remain subject to the respective brand guidelines. The artwork generator for the two featured project covers is scripts/art.py.
+The shared visual signature is an isometric server rack with inspectable ports. Read [DESIGN.md](DESIGN.md) before changing the palette, typography or layout. Original project illustrations in public/art are conceptual. The four Fontsource packages supply self-hosted WOFF2 fonts with license notices in public/fonts/licenses. The technology marks derive from Simple Icons and remain subject to the respective brand guidelines. The artwork generator for the featured project cover is scripts/art.py.
 
 ## Quality checks
 
@@ -91,7 +91,7 @@ Select **GitHub Actions** as the Pages source in the public 029MP/029MP.github.i
 
 ## Limitations
 
-The source profile supplies no résumé, portrait, public email, LinkedIn or Telegram URL. GitHub is the published contact channel. Private project repositories and unverified demos have no outbound links. GitHub’s contribution calendar is available on the profile. The site has no field telemetry for INP. Lighthouse scores apply to the measured local production build.
+The source profile supplies no résumé, portrait or LinkedIn URL. Email, Telegram and GitHub are listed under Contact. Private project repositories and unverified demos have no outbound links. GitHub’s contribution calendar is available on the profile. The site has no field telemetry for INP. Lighthouse scores apply to the measured local production build.
 
 No project-wide license has been specified. Font notices accompany the bundled fonts.
 

@@ -48,7 +48,11 @@ export function reply(input: string, lang: Lang, history: string[]) {
     case "github":
       return profile.github;
     case "contact":
-      return profile.location[lang] + " · " + profile.github;
+      return [
+        profile.location[lang],
+        profile.github,
+        ...profile.social.map((link) => link.url),
+      ].join("\n");
     case "resume":
       return (
         profile.resume ??

@@ -33,7 +33,10 @@ export const profile = {
   ),
   location: pair("تهران، ایران", "Tehran, Iran"),
   resume: null as string | null,
-  social: [] as { label: string; url: string }[],
+  social: [
+    { label: "the.immdoo@gmail.com", url: "mailto:the.immdoo@gmail.com" },
+    { label: "@iMmdooo", url: "https://t.me/iMmdooo" },
+  ],
 };
 export const nav = {
   home: pair("خانه", "Home"),
@@ -129,33 +132,6 @@ export const projects = [
     architecture: pair(
       "Express و Prisma داده‌های اصلی را در PostgreSQL نگه می‌دارند. Redis صف BullMQ را برای کارگرهای یادآوری پشتیبانی می‌کند.",
       "Express and Prisma persist application data in PostgreSQL. Redis backs the BullMQ queues consumed by reminder workers.",
-    ),
-  },
-  {
-    slug: "moon-star",
-    name: pair("ماه من و ستاره تو", "My Moon & Your Star"),
-    label: "My Moon & Your Star",
-    category: pair(
-      "فول‌استک · بدون سرور · سه‌بعدی",
-      "Full-stack · Serverless · 3D",
-    ),
-    stack:
-      "React · React Three Fiber · Three.js · TypeScript · Tailwind CSS · Cloudflare Pages · D1 · R2",
-    summary: pair(
-      "صورت فلکی تعاملی برای روایت خاطره‌ها و مرور عکس‌ها در یک آسمان سه‌بعدی.",
-      "An interactive constellation for exploring memories, stories and photo galleries in 3D.",
-    ),
-    challenge: pair(
-      "صحنهٔ سه‌بعدی به متن و عکس نیاز دارد و این دو نوع داده شیوهٔ نگهداری متفاوتی دارند.",
-      "The 3D scene needs both structured stories and binary media, with different storage requirements.",
-    ),
-    role: pair(
-      "صحنهٔ تعاملی را با React Three Fiber ساختم و ذخیره‌سازی داده و رسانه را روی Cloudflare پیاده کردم.",
-      "I built the React Three Fiber scene and implemented data and media storage on Cloudflare.",
-    ),
-    architecture: pair(
-      "Pages رابط وب را ارائه می‌کند. D1 داده‌های ساختاریافته و R2 فایل‌های رسانه را نگه می‌دارد.",
-      "Pages serves the web experience. D1 stores structured records and R2 holds the media objects.",
     ),
   },
   {

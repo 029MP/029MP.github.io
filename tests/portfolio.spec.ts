@@ -53,7 +53,6 @@ test("all projects refresh with localized metadata", async ({ page }) => {
   for (const lang of ["fa", "en"])
     for (const slug of [
       "tavalodto",
-      "moon-star",
       "banmc",
       "jalali-analytics",
       "yuta-deployments",

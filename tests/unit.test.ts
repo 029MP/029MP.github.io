@@ -22,14 +22,14 @@ describe("local shell", () => {
     expect(complete("zzz")).toEqual([]);
   });
 });
-it("has ten unique case routes", () => {
+it("has eight unique case routes", () => {
   expect(
     new Set(
       projects.flatMap((p) =>
         (["en", "fa"] as const).map((l) => casePath(l, p.slug)),
       ),
     ).size,
-  ).toBe(10);
+  ).toBe(8);
 });
 it("connects all lab stages", () => {
   for (const d of labs) {
