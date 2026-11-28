@@ -1071,3 +1071,15 @@ footer .wordmark {
   height: 200px;
   border-radius: 6px;
 }
+
+.terminal .output form {
+  border: 0;
+  padding: 0;
+  font: inherit;
+}
+.shell-hint {
+  padding-block-end: 12px;
+}
+.wordmark img {
+  border-radius: 9px;
+}

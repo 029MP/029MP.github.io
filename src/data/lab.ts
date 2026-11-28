@@ -137,9 +137,9 @@ export const labs = [
         "The proxy manages entry and backend routing.",
       ),
       n(
-        "Authentication",
-        "LimboAuth و LimboAPI ورود اولیه را مدیریت می‌کنند.",
-        "LimboAuth and LimboAPI handle pre-login authentication.",
+        "Custom Auth",
+        "سامانه‌ای که برای BanMC طراحی کردم ثبت‌نام و ورود بازیکن را مدیریت می‌کند.",
+        "I designed BanMC’s custom registration and login system.",
       ),
       n(
         "Game servers",
@@ -157,6 +157,38 @@ export const labs = [
       [222, 100],
       [379, 100],
       [536, 100],
+    ],
+  },
+  {
+    name: pair(
+      "اتصال بازی به سایت (در حال توسعه)",
+      "Game-to-web link (in development)",
+    ),
+    nodes: [
+      n(
+        "Game network",
+        "شبکهٔ بازی BanMC مبدا این اتصال است.",
+        "The BanMC game network is the source of this integration.",
+      ),
+      n(
+        "Custom plugin",
+        "پلاگین اختصاصی اتصال به بک‌اند سایت در حال توسعه است.",
+        "The custom plugin connecting the game network to the website backend is in development.",
+      ),
+      n(
+        "Web backend",
+        "بک‌اند سایت مقصد اتصال است.",
+        "The website backend is the target of the integration.",
+      ),
+    ],
+    edges: [
+      [0, 1],
+      [1, 2],
+    ],
+    pos: [
+      [85, 100],
+      [302, 100],
+      [520, 100],
     ],
   },
 ];

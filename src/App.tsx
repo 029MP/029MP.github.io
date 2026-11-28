@@ -49,7 +49,7 @@ const Lab = lazy(() => import("./components/Lab")),
 function Wordmark() {
   return (
     <span dir="ltr" className="wordmark">
-      <img src="/favicon.svg" width="33" height="33" alt="" />
+      <img src="/art/mmdoo.webp" width="46" height="46" alt="" />
       MmDoo<span className="brand-dot">.</span>
     </span>
   );
@@ -225,7 +225,7 @@ export default function App({ lang, slug }: { lang: Lang; slug?: string }) {
             <h1>{current.name[lang]}</h1>
             <p className="lead">{current.summary[lang]}</p>
             <span className="chip">{current.category[lang]}</span>
-            {current.slug === "tavalodto" && (
+            {(current.slug === "tavalodto" || current.slug === "banmc") && (
               <img
                 className="caseart"
                 src={art(current.slug)}
@@ -244,6 +244,14 @@ export default function App({ lang, slug }: { lang: Lang; slug?: string }) {
                 fa ? "معماری و پیاده‌سازی" : "Architecture & implementation",
                 current.architecture[lang],
               ],
+              ...(current.inProgress
+                ? [
+                    [
+                      fa ? "در حال توسعه" : "In development",
+                      current.inProgress[lang],
+                    ],
+                  ]
+                : []),
             ].map(([h, p]) => (
               <section className="caserow" key={h}>
                 <h2>{h}</h2>

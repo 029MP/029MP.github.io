@@ -108,56 +108,33 @@ export const nodes = [
 ] as const;
 export const projects = [
   {
-    slug: "tavalodto",
-    name: pair("تولدتو", "TavalodTO"),
-    label: "TavalodTO",
-    category: pair(
-      "بک‌اند · فول‌استک · دواپس",
-      "Backend · Full-stack · DevOps",
-    ),
-    stack:
-      "Node.js · Express · TypeScript · PostgreSQL · Prisma · Redis · BullMQ · React · Docker",
-    summary: pair(
-      "یادآور تولد، پیشنهاد هدیه و کمپین‌های فروشگاهی با یک صف پردازش مستقل.",
-      "Birthday reminders, gift recommendations, merchant campaigns and referrals backed by a job queue.",
-    ),
-    challenge: pair(
-      "درخواست کاربر و زمان ارسال یادآوری دو چرخهٔ متفاوت دارند.",
-      "User requests and scheduled reminders follow different timelines.",
-    ),
-    role: pair(
-      "بک‌اند PERN را طراحی کردم، کارگرهای زمان‌بندی‌شده را با BullMQ ساختم و استقرار کانتینری را بر عهده گرفتم.",
-      "I designed the PERN backend, implemented scheduled BullMQ workers and managed container deployment.",
-    ),
-    architecture: pair(
-      "Express و Prisma داده‌های اصلی را در PostgreSQL نگه می‌دارند. Redis صف BullMQ را برای کارگرهای یادآوری پشتیبانی می‌کند.",
-      "Express and Prisma persist application data in PostgreSQL. Redis backs the BullMQ queues consumed by reminder workers.",
-    ),
-  },
-  {
     slug: "banmc",
     name: pair("شبکه BanMC", "BanMC Network"),
     label: "BanMC",
+    inProgress: pair(
+      "در حال ساخت پلاگین اختصاصی برای اتصال شبکهٔ بازی BanMC به بک‌اند سایت آن هستم.",
+      "I’m building a custom plugin to connect the BanMC game network to its website backend.",
+    ),
     category: pair(
       "زیرساخت · لینوکس · شبکه",
       "Infrastructure · Linux · Networking",
     ),
-    stack: "Linux · Velocity · Paper · Purpur · LimboAuth · LimboAPI",
+    stack: "Linux · Velocity · Paper · Purpur · Custom Auth",
     summary: pair(
       "راه‌اندازی و پیکربندی شبکهٔ چندسروری ماینکرفت BanMC، از پراکسی و ورود بازیکن تا سرورهای بازی.",
       "Configured BanMC’s multi-server Minecraft infrastructure, from proxy routing and player login to game servers.",
     ),
     challenge: pair(
-      "احراز هویت و فیلتر ربات باید پیش از ورود به سرور بازی انجام شود.",
-      "Players need pre-login authentication and bot filtering before reaching a game server.",
+      "ثبت‌نام و ورود بازیکن باید پیش از هدایت او به سرور بازی انجام شود.",
+      "Players need to register and authenticate before reaching a game server.",
     ),
     role: pair(
-      "مسیرهای Velocity و سرورهای Paper و Purpur را پیکربندی کردم و جریان ثبت‌نام و ورود را با LimboAuth راه انداختم. راهنمای فارسی دستورهای ثبت‌نام و ورود بازیکنان را هم آماده کردم.",
-      "I configured Velocity routing and Paper/Purpur servers, set up registration and login with LimboAuth, and prepared the Persian player onboarding guide.",
+      "مسیرهای Velocity و سرورهای Paper و Purpur را پیکربندی کردم و سامانهٔ اختصاصی ثبت‌نام و ورود را طراحی کردم. راهنمای فارسی دستورهای ثبت‌نام و ورود بازیکنان را هم آماده کردم.",
+      "I configured Velocity routing and Paper/Purpur servers, designed the custom registration and login system, and prepared the Persian player onboarding guide.",
     ),
     architecture: pair(
-      "Velocity نقطهٔ ورود شبکه است. LimboAuth و LimboAPI احراز هویت و فیلتر ربات پیش از ورود به سرورهای بازی را پوشش می‌دهند. پس از ورود، Velocity بازیکن را به سرور بازی هدایت می‌کند.",
-      "Velocity is the network entry point. LimboAuth and LimboAPI support pre-login authentication and bot filtering, then Velocity routes the authenticated player to a game server.",
+      "Velocity نقطهٔ ورود شبکه است. سامانهٔ اختصاصی احراز هویت، ثبت‌نام و ورود را پیش از هدایت بازیکن به سرور بازی انجام می‌دهد. پس از ورود، Velocity بازیکن را به سرور بازی هدایت می‌کند.",
+      "Velocity is the network entry point. The custom authentication system handles registration and login before Velocity routes the player to a game server.",
     ),
   },
   {
@@ -182,6 +159,33 @@ export const projects = [
     architecture: pair(
       "پنل مدیریت از بک‌اند PHP برای ثبت محصولات و خواندن داده‌های فروش از دیتابیس SQL استفاده می‌کند.",
       "The admin panel uses the PHP backend to create products and read sales data from the SQL database.",
+    ),
+  },
+  {
+    slug: "tavalodto",
+    name: pair("تولدتو", "TavalodTO"),
+    label: "TavalodTO",
+    category: pair(
+      "بک‌اند · فول‌استک · دواپس",
+      "Backend · Full-stack · DevOps",
+    ),
+    stack:
+      "Node.js · Express · TypeScript · PostgreSQL · Prisma · Redis · BullMQ · React · Docker",
+    summary: pair(
+      "یادآور تولد، پیشنهاد هدیه و کمپین‌های فروشگاهی با یک صف پردازش مستقل.",
+      "Birthday reminders, gift recommendations, merchant campaigns and referrals backed by a job queue.",
+    ),
+    challenge: pair(
+      "درخواست کاربر و زمان ارسال یادآوری دو چرخهٔ متفاوت دارند.",
+      "User requests and scheduled reminders follow different timelines.",
+    ),
+    role: pair(
+      "بک‌اند PERN را طراحی کردم، کارگرهای زمان‌بندی‌شده را با BullMQ ساختم و استقرار کانتینری را بر عهده گرفتم.",
+      "I designed the PERN backend, implemented scheduled BullMQ workers and managed container deployment.",
+    ),
+    architecture: pair(
+      "Express و Prisma داده‌های اصلی را در PostgreSQL نگه می‌دارند. Redis صف BullMQ را برای کارگرهای یادآوری پشتیبانی می‌کند.",
+      "Express and Prisma persist application data in PostgreSQL. Redis backs the BullMQ queues consumed by reminder workers.",
     ),
   },
 ];
