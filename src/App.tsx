@@ -18,7 +18,8 @@ import {
   Braces,
   Server,
   Database,
-  Boxes,
+  Mail,
+  Send,
   Monitor,
   BrainCircuit,
   Plus,
@@ -249,6 +250,12 @@ export default function App({ lang, slug }: { lang: Lang; slug?: string }) {
                 <p>{p}</p>
               </section>
             ))}
+            {current.website && (
+              <a className="button primary" href={current.website}>
+                {fa ? "مشاهده فروشگاه" : "Visit storefront"}{" "}
+                <ArrowUpRight size={15} />
+              </a>
+            )}
             <div className="techline" dir="ltr">
               {current.stack}
             </div>
@@ -318,7 +325,7 @@ export default function App({ lang, slug }: { lang: Lang; slug?: string }) {
               >
                 <span className="sectionnote">
                   <BookOpen size={15} />
-                  {fa ? "چهار مطالعهٔ موردی" : "Four case studies"}
+                  {fa ? "سه مطالعهٔ موردی" : "Three case studies"}
                 </span>
               </SectionHead>
               <div className="features">
@@ -339,7 +346,7 @@ export default function App({ lang, slug }: { lang: Lang; slug?: string }) {
               </div>
               <div className="projectrows">
                 {projects.slice(1).map((p, i) => {
-                  const Icon = [Net, Database, Boxes][i];
+                  const Icon = [Net, Database][i];
                   return (
                     <a key={p.slug} href={casePath(lang, p.slug)}>
                       <span className="rowicon">
@@ -473,6 +480,11 @@ export default function App({ lang, slug }: { lang: Lang; slug?: string }) {
                     key={s.url}
                     href={s.url}
                   >
+                    {s.url.startsWith("mailto:") ? (
+                      <Mail size={18} />
+                    ) : (
+                      <Send size={18} />
+                    )}
                     {s.label}
                   </a>
                 ))}

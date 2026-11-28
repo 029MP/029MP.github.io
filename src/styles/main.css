@@ -1048,3 +1048,26 @@ footer .wordmark {
     padding: 0;
   }
 }
+.features:has(> :only-child) {
+  grid-template-columns: minmax(0, 1fr);
+}
+.shell-hint {
+  padding: 8px 16px 0;
+  font-size: 0.78rem;
+}
+.shell-clear {
+  color: var(--muted);
+  padding: 6px;
+  margin-inline-start: 10px;
+  border-radius: 4px;
+}
+.shell-clear:hover {
+  color: var(--mint);
+  background: var(--bg);
+}
+.terminal .output {
+  background: radial-gradient(ellipse at top, #14232c, #0a1117 70%);
+  padding: 14px;
+  height: 200px;
+  border-radius: 6px;
+}

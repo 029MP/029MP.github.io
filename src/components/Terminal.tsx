@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from "react";
-import { TerminalSquare } from "lucide-react";
+import { TerminalSquare, Play, Trash2 } from "lucide-react";
 import { commands, complete, reply } from "../data/commands";
 import type { Lang } from "../data/content";
 export default function Terminal({ lang }: { lang: Lang }) {
@@ -36,6 +36,13 @@ export default function Terminal({ lang }: { lang: Lang }) {
       <div className="terminalbar" dir="ltr">
         <TerminalSquare size={16} /> mmdoo / shell{" "}
         <span>{fa ? "شبیه‌ساز محلی" : "local simulation"}</span>
+        <button
+          className="shell-clear"
+          onClick={() => run("clear")}
+          aria-label={fa ? "پاک کردن خروجی" : "Clear output"}
+        >
+          <Trash2 size={16} />
+        </button>
       </div>
       <div
         ref={out}
@@ -95,10 +102,20 @@ export default function Terminal({ lang }: { lang: Lang }) {
             }
           }}
         />
-        <button>{fa ? "اجرا" : "Run"}</button>
+        <button>
+          <Play size={14} /> {fa ? "اجرا" : "Run"}
+        </button>
       </form>
+      <p className="shell-hint">
+        {fa
+          ? "↑ و ↓ تاریخچه · Tab تکمیل دستور · Enter اجرا"
+          : "↑ / ↓ History · Tab complete · Enter run"}
+      </p>
       <div className="suggest" dir="ltr">
-        {(value ? complete(value) : [commands[0], "projects", "neofetch"])
+        {(value
+          ? complete(value)
+          : [commands[0], "projects", "contact", "neofetch"]
+        )
           .slice(0, 4)
           .map((c) => (
             <button key={c} onClick={() => run(c)}>

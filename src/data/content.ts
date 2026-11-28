@@ -144,69 +144,44 @@ export const projects = [
     ),
     stack: "Linux · Velocity · Paper · Purpur · LimboAuth · LimboAPI",
     summary: pair(
-      "زیرساخت چندسروری ماینکرفت برای بازیکنان Java و Bedrock.",
-      "Multi-server Minecraft infrastructure for Java and Bedrock players.",
+      "راه‌اندازی و پیکربندی شبکهٔ چندسروری ماینکرفت BanMC، از پراکسی و ورود بازیکن تا سرورهای بازی.",
+      "Configured BanMC’s multi-server Minecraft infrastructure, from proxy routing and player login to game servers.",
     ),
     challenge: pair(
       "احراز هویت و فیلتر ربات باید پیش از ورود به سرور بازی انجام شود.",
       "Players need pre-login authentication and bot filtering before reaching a game server.",
     ),
     role: pair(
-      "مسیرهای Velocity، سرورهای Paper و Purpur و لایهٔ ورود سبک را پیکربندی کردم.",
-      "I configured Velocity routing, tuned Paper and Purpur servers and implemented the pre-login layer.",
+      "مسیرهای Velocity و سرورهای Paper و Purpur را پیکربندی کردم و جریان ثبت‌نام و ورود را با LimboAuth راه انداختم. راهنمای فارسی دستورهای ثبت‌نام و ورود بازیکنان را هم آماده کردم.",
+      "I configured Velocity routing and Paper/Purpur servers, set up registration and login with LimboAuth, and prepared the Persian player onboarding guide.",
     ),
     architecture: pair(
-      "Velocity بازیکن را از لایهٔ LimboAuth و LimboAPI به سرور بازی هدایت می‌کند.",
-      "Velocity routes players through the LimboAuth and LimboAPI layer to the game servers.",
+      "Velocity نقطهٔ ورود شبکه است. LimboAuth و LimboAPI احراز هویت و فیلتر ربات پیش از ورود به سرورهای بازی را پوشش می‌دهند. پس از ورود، Velocity بازیکن را به سرور بازی هدایت می‌کند.",
+      "Velocity is the network entry point. LimboAuth and LimboAPI support pre-login authentication and bot filtering, then Velocity routes the authenticated player to a game server.",
     ),
   },
   {
-    slug: "jalali-analytics",
-    name: pair("API تحلیل فروش جلالی", "Jalali Sales Analytics API"),
-    label: "Jalali Analytics",
+    slug: "mahdilambo",
+    name: pair("فروشگاه مهدی لمبو", "MahdiLambo Store"),
+    label: "MahdiLambo",
+    website: "https://mahdilambo.ir/",
     category: pair("بک‌اند · پایگاه داده", "Backend · Database"),
-    stack: "PHP · SQL · REST API · Linux · cPanel",
+    stack: "PHP · SQL · cPanel",
     summary: pair(
-      "گزارش فروش ماهانه و اتصال داده‌های فروشگاه به بازارگاه.",
-      "Monthly sales reporting and marketplace feed integration for e-commerce.",
+      "اصلاح بک‌اند فروشگاه و اضافه‌کردن ثبت محصول و گزارش فروش به پنل مدیریت.",
+      "Backend improvements for MahdiLambo, including product creation and sales reporting in the admin panel.",
     ),
     challenge: pair(
-      "فروش هر ماه باید با مرزهای ماه در تقویم جلالی جمع‌بندی شود.",
-      "Monthly totals must respect Solar Hijri calendar boundaries.",
+      "قابلیت‌های مدیریت محصول و گزارش فروش باید با ساختار PHP و دیتابیس موجود فروشگاه هماهنگ می‌شدند.",
+      "The new admin features had to fit the existing PHP and database structure.",
     ),
     role: pair(
-      "اندپوینت‌های PHP و SQL را توسعه دادم و اتصال فید بازارگاه و استقرار را انجام دادم.",
-      "I developed PHP and SQL endpoints and handled marketplace feeds and production deployment.",
+      "بک‌اند موجود را اصلاح کردم و قابلیت‌های افزودن محصول و گزارش فروش را به پنل مدیریت متصل کردم.",
+      "I updated the existing backend and connected product creation and sales reports to the admin panel.",
     ),
     architecture: pair(
-      "اندپوینت REST، نتایج تجمیع SQL را برای نمودار فروش ماهانه ارائه می‌دهد.",
-      "The REST endpoint serves SQL aggregates to monthly sales charts.",
-    ),
-  },
-  {
-    slug: "yuta-deployments",
-    name: pair(
-      "فروشگاه یوتا و استقرار مشتریان",
-      "Yuta Store & Client Deployments",
-    ),
-    label: "Yuta Store",
-    category: pair("استقرار · بک‌اند", "Deployment · Backend"),
-    stack: "Linux VPS · Docker · Coolify · Cloudflare · Node.js",
-    summary: pair(
-      "راه‌اندازی زیرساخت عملیاتی فروشگاه‌ها از دامنه تا درگاه پرداخت.",
-      "Storefront infrastructure, from verified domains to payment gateway integrations.",
-    ),
-    challenge: pair(
-      "دامنه، محیط اجرای برنامه و الزامات پرداخت باید در زمان انتشار هماهنگ باشند.",
-      "Domains, runtime environments and payment integrations must line up at launch.",
-    ),
-    role: pair(
-      "استقرار روی VPS را تنظیم کردم و اتصال درگاه پرداخت ایرانی و اینماد را پیاده کردم.",
-      "I configured VPS deployments and integrated Iranian payment gateways and eNamad trust seals.",
-    ),
-    architecture: pair(
-      "Cloudflare مدیریت لبه و دامنه را پوشش می‌دهد و Coolify اجرای کانتینرها روی لینوکس را مدیریت می‌کند.",
-      "Cloudflare handles domains and the edge, with Coolify managing container deployments on Linux.",
+      "پنل مدیریت از بک‌اند PHP برای ثبت محصولات و خواندن داده‌های فروش از دیتابیس SQL استفاده می‌کند.",
+      "The admin panel uses the PHP backend to create products and read sales data from the SQL database.",
     ),
   },
 ];

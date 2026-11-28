@@ -51,12 +51,7 @@ test("shell and keyboard palette", async ({ page }) => {
 });
 test("all projects refresh with localized metadata", async ({ page }) => {
   for (const lang of ["fa", "en"])
-    for (const slug of [
-      "tavalodto",
-      "banmc",
-      "jalali-analytics",
-      "yuta-deployments",
-    ]) {
+    for (const slug of ["tavalodto", "banmc", "mahdilambo"]) {
       const path = "/" + lang + "/projects/" + slug + "/";
       expect((await page.goto(path))?.status()).toBe(200);
       await page.reload();
