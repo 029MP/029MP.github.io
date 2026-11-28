@@ -1,0 +1,40 @@
+{
+  "updated": "2026-11-28T13:24:04.730Z",
+  "avatar": "https://avatars.githubusercontent.com/u/116352879?v=4",
+  "followers": 1,
+  "repos": 2,
+  "stars": 0,
+  "languages": [
+    {
+      "name": "TypeScript",
+      "bytes": 65411
+    },
+    {
+      "name": "CSS",
+      "bytes": 17831
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 8060
+    },
+    {
+      "name": "Python",
+      "bytes": 4877
+    },
+    {
+      "name": "HTML",
+      "bytes": 437
+    }
+  ],
+  "featured": [
+    {
+      "name": "029MP",
+      "url": "https://github.com/029MP/029MP"
+    },
+    {
+      "name": "029MP.github.io",
+      "url": "https://github.com/029MP/029MP.github.io"
+    }
+  ],
+  "activity": []
+}

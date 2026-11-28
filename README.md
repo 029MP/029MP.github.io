@@ -94,3 +94,13 @@ Select **GitHub Actions** as the Pages source in the public 029MP/029MP.github.i
 The source profile supplies no résumé, portrait, public email, LinkedIn or Telegram URL. GitHub is the published contact channel. Private project repositories and unverified demos have no outbound links. GitHub’s contribution calendar is available on the profile. The site has no field telemetry for INP. Lighthouse scores apply to the measured local production build.
 
 No project-wide license has been specified. Font notices accompany the bundled fonts.
+
+### Branch-based Pages publishing
+
+The checked-in HTML, fonts and hashed assets at the repository root are a complete static release. GitHub's built-in branch publisher can serve this release while the account's custom Actions runners are unavailable. The editable HTML template is web/index.html. Update the source and regenerate the snapshot before pushing to main in this mode:
+
+```sh
+npm run pages:snapshot
+```
+
+The script records generated paths in scripts/pages-snapshot.json so it can remove superseded assets on the next release. When custom Actions are available, select GitHub Actions in Pages settings to use the gated build and daily refresh pipeline. A source-only edit on the branch publisher requires regenerating the snapshot.

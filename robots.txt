@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://029mp.github.io/sitemap.xml

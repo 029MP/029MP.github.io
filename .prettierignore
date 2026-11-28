@@ -6,3 +6,11 @@ package-lock.json
 test-results
 playwright-report
 
+/assets/
+/art/
+/data/
+/fonts/
+/en/
+/fa/
+/index.html
+/404.html

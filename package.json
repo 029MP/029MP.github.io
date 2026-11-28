@@ -11,9 +11,10 @@
     "lint": "eslint src tests",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "test": "vitest run tests/unit.test.ts",
+    "test": "vitest run --root . tests/unit.test.ts",
     "test:e2e": "playwright test",
-    "data": "node scripts/github.mjs"
+    "data": "node scripts/github.mjs",
+    "pages:snapshot": "npm run build && node scripts/snapshot.mjs"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5",
