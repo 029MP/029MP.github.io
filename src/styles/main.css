@@ -762,6 +762,12 @@ footer,
   caret-color: var(--mint);
   padding: 6px 0;
 }
+.terminal input:focus-visible {
+  outline: none;
+}
+.terminal form:focus-within label {
+  color: var(--text);
+}
 .suggest {
   padding: 8px 14px;
 }
